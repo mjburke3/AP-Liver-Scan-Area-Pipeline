@@ -2,7 +2,7 @@
 
 A CellProfiler pipeline that measures the percentage of tissue area positive for alkaline phosphatase (AP) staining in whole-section scans of mouse liver. It was used to quantify AAV-mediated AP expression in host mouse liver.
 
-> \*\*Citation:\*\* Burke MJ, Yue Y, Han J, et al. Manuscript under review at \*Nature Communications\* (NCOMMS-25-90002B).
+> \*\*Citation:\*\* Burke MJ, Yue Y, Han J, et al. Manuscript under review.
 > \*\*Archived release (DOI):\*\* https://doi.org/(PENDING)
 
 ## Files
