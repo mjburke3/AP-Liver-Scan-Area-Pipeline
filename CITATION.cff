@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the associated manuscript (Burke MJ, Yue Y, Han J, et al., under review at Nature Communications, NCOMMS-25-90002B)."
+title: "AP-Liver-Scan-Area-Pipeline: CellProfiler pipeline for AP-positive area in whole liver sections"
+abstract: "CellProfiler pipeline measuring the percentage of alkaline phosphatase-positive tissue area in whole-section liver scans."
+type: software
+license: MIT
+authors:
+  - family-names: Burke
+    given-names: Matthew J.
+    orcid: "https://orcid.org/0000-0002-9112-5452"
+    affiliation: "Department of Molecular Microbiology and Immunology, School of Medicine, University of Missouri, Columbia, MO"
+repository-code: "https://github.com/mjburke3/AP-Liver-Scan-Area-Pipeline"
+keywords:
+  - "CellProfiler"
+  - "alkaline phosphatase"
+  - "liver"
+  - "image analysis"
