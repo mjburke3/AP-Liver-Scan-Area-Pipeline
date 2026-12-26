@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below, and cite the associated manuscript (Burke MJ, Yue Y, Han J, et al., under review at Nature Communications, NCOMMS-25-90002B)."
+message: "If you use this software, please cite it as below, and cite the associated manuscript (Burke MJ, Yue Y, Han J, et al., manusccript under review)."
 title: "AP-Liver-Scan-Area-Pipeline: CellProfiler pipeline for AP-positive area in whole liver sections"
 abstract: "CellProfiler pipeline measuring the percentage of alkaline phosphatase-positive tissue area in whole-section liver scans."
 type: software
