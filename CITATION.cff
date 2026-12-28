@@ -4,6 +4,8 @@ title: "AP-Liver-Scan-Area-Pipeline: CellProfiler pipeline for AP-positive area 
 abstract: "CellProfiler pipeline measuring the percentage of alkaline phosphatase-positive tissue area in whole-section liver scans."
 type: software
 license: MIT
+doi: "10.5281/zenodo.25732607"
+version: "1.0"
 authors:
   - family-names: Burke
     given-names: Matthew J.
