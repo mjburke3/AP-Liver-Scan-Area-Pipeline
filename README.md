@@ -2,18 +2,18 @@
 
 A CellProfiler pipeline that measures the percentage of tissue area positive for alkaline phosphatase (AP) staining in whole-section scans of mouse liver. It was used to quantify AAV-mediated AP expression in host mouse liver.
 
-> \*\*Citation:\*\* Burke MJ, Yue Y, Han J, et al. Manuscript under review.
-> \*\*Archived release (DOI):\*\* https://doi.org/(PENDING)
+> **Citation:** Burke MJ, Yue Y, Han J, et al. Manuscript under review.
+> **Archived release (DOI):** https://doi.org/(PENDING)
 
 ## Files
 
 |File|Description|
 |-|-|
-|`AP\_Area\_Pipeline.cppipe`|CellProfiler pipeline (plain text: every module and setting can also be read in any text editor)|
+|`AP_Area_Pipeline.cppipe`|CellProfiler pipeline (plain text: every module and setting can also be read in any text editor)|
 |`LICENSE`|MIT license|
 |`CITATION.cff`|Citation information|
 
-To use it, open CellProfiler, choose File > Import > Pipeline from File, select `AP\_Area\_Pipeline.cppipe`, then drag your images into the Images module.
+To use it, open CellProfiler, choose File > Import > Pipeline from File, select `AP_Area_Pipeline.cppipe`, then drag your images into the Images module.
 
 ## Requirements and imaging
 
